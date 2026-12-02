@@ -15,27 +15,45 @@
 
 
 
-fun main() {
-    print("Введите баллы (0–100): ")
-    val points = readlnOrNull()?.toIntOrNull()
+//fun main() {
+  //  print("Введите баллы (0–100): ")
+    //val points = readlnOrNull()?.toIntOrNull()
 
-    if (points == null) {
+    //if (points == null) {
+      //  println("Ошибка: введите целое число")
+       // return
+    //}
+
+    //if (points < 0 || points > 100) {
+      //  println("Ошибка: баллы должны быть от 0 до 100")
+       // return
+    //}
+
+    //val grade = when {
+      //  points >= 90 -> "A"
+        //points >= 75 -> "B"
+        //points >= 50 -> "C"
+        //points >= 30 -> "D"
+        //else         -> "F"
+    //}
+
+
+
+
+
+    fun main() {
+    print("Введите число N: ")
+    val n = readlnOrNull()?.toIntOrNull()
+
+    if (n == null) {
         println("Ошибка: введите целое число")
         return
     }
 
-    if (points < 0 || points > 100) {
-        println("Ошибка: баллы должны быть от 0 до 100")
-        return
+    for (i in 1..10) {
+        println("$n * $i = ${n * i}")
     }
-
-    val grade = when {
-        points >= 90 -> "A"
-        points >= 75 -> "B"
-        points >= 50 -> "C"
-        points >= 30 -> "D"
-        else         -> "F"
-    }
+}
 
     println("Оценка: $grade")
 }
